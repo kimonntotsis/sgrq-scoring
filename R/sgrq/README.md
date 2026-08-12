@@ -86,7 +86,7 @@ Letters `a`/`b`/… or 1-based integers, or `NA`.
 | Total max | 3989.4 | 3201.9 |
 | Function | `score_sgrq()` | `score_sgrq_c()` |
 
-Do **not** mix item coding between instruments.
+Item coding is not interchangeable between the two instruments.
 
 ## Dependencies
 

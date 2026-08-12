@@ -1,17 +1,11 @@
 # SGRQ / SGRQ-C scoring (R)
 
-Research implementation of the **St George’s Respiratory Questionnaire** scoring algorithms in base R.
+Base-R scoring for the St George’s Respiratory Questionnaire.
 
-| Instrument | Folder | Manual version used in this repo |
-|------------|--------|----------------------------------|
-| **SGRQ-C** (40-item, COPD-specific) | [`R/sgrq_c/`](R/sgrq_c/) | **SGRQ-C Manual, Version 1.4, January 2023** (P.W. Jones / SGUL) |
-| **SGRQ** (original / general, ~50 items) | [`R/sgrq/`](R/sgrq/) | **SGRQ Manual, Version 2.4, March 2022** (P.W. Jones / SGUL) |
-
-These versions are also stated at the top of each `*_score.R` file and instrument README.
-
-## Why one repository?
-
-One repo with both instruments is intentional: they share the same family, people often need both, and SGRQ-C scores can optionally be converted to SGRQ-comparable units (SGRQ-C Manual §6.5). Separate tiny repos would duplicate docs and make version tracking harder.
+| Instrument | Folder | Manual |
+|------------|--------|--------|
+| **SGRQ-C** (40-item, COPD) | [`R/sgrq_c/`](R/sgrq_c/) | Version 1.4, January 2023 |
+| **SGRQ** (~50-item, general) | [`R/sgrq/`](R/sgrq/) | Version 2.4, March 2022 |
 
 ## Quick start
 
@@ -21,35 +15,31 @@ setwd("R/sgrq_c")
 source("sgrq_c_score.R")
 score_sgrq_c(sgrq_c_demo_data(3), convert_to_sgrq = TRUE)
 
-# Original SGRQ
+# SGRQ
 setwd("../sgrq")
 source("sgrq_score.R")
 score_sgrq(sgrq_demo_data(3))
 ```
 
-See each folder’s README for column layouts, missing-item rules, and examples.
+Column layouts and missing-item rules are in each folder’s README.
 
-## Source manuals (not bundled)
+## Manuals
 
-This repository **does not** redistribute the copyrighted questionnaires or PDF manuals. Obtain them from St George’s, University of London:
+Questionnaires and PDF manuals are not included here (copyright SGUL). Get them from:
 
-- https://www.sgul.ac.uk/research/research-operations/research-administration/st-georges-respiratory-questionnaire
+https://www.sgul.ac.uk/research/research-operations/research-administration/st-georges-respiratory-questionnaire
 
-Implementation is based on the published item weights and scoring algorithms in the manuals named above.
+Weights and scoring follow the manuals listed above. For regulated use, check against the official SGUL Excel calculator (`sgrq@sgul.ac.uk`).
 
-## Important notes
+The front-page global health rating is not part of SGRQ/SGRQ-C scoring. In SGRQ-C, `booklet = "mint"` is optional handling for a non-standard booklet; default is `"official"`.
 
-- Front-page global health rating is **not** part of SGRQ / SGRQ-C scoring.
-- Optional `booklet = "mint"` in SGRQ-C is for a known non-standard booklet variant (extra Q3 option / missing Q4 option); default is `"official"`.
-- For regulatory or commercial use, cross-check against the official SGUL Excel calculator (`sgrq@sgul.ac.uk`).
-
-## Citation (instruments)
+## Citation
 
 Jones PW, Quirk FH, Baveystock CM. The St George's Respiratory Questionnaire. *Respir Med* 1991;85(Suppl B):25–31.
 
 Meguro M, Barley EA, Spencer S, Jones PW. Development and validation of an improved COPD-specific version of the St George's Respiratory Questionnaire. *Chest* 2006;132:456–463.
 
-## License / copyright
+## License
 
-- **R code in this repository:** see [`LICENSE`](LICENSE) (MIT for the scoring code contribution).
-- **SGRQ / SGRQ-C instruments, manuals, and weights:** copyright Professor P.W. Jones / St George’s, University of London. See [`NOTICE`](NOTICE).
+R code: [`LICENSE`](LICENSE) (MIT).  
+Instruments/manuals/weights: copyright P.W. Jones / St George’s, University of London — see [`NOTICE`](NOTICE).
