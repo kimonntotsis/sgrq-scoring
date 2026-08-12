@@ -1,0 +1,21 @@
+SGRQ and SGRQ-C
+===============
+
+The St George’s Respiratory Questionnaire (SGRQ) and the COPD-specific
+SGRQ-C, including questionnaire wording, manuals, and empirically derived
+item weights, are copyright of Professor P.W. Jones / St George’s,
+University of London.
+
+This repository provides an independent research implementation of the
+published scoring algorithms. It does not claim ownership of the
+instruments and does not redistribute the official PDF questionnaires or
+manuals.
+
+For official materials and the Excel calculator, contact:
+  sgrq@sgul.ac.uk
+or see the SGUL SGRQ pages.
+
+Manual versions implemented here
+--------------------------------
+- SGRQ-C Manual, Version 1.4, January 2023
+- SGRQ Manual, Version 2.4, March 2022

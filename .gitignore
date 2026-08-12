@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.DS_Store
+*.pdf
+*.docx
+*.xlsx
+data/
+raw/
+.venv/
+__pycache__/
